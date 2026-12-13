@@ -10,7 +10,10 @@ Rewritten every session. Only what is true today. History: `CHANGELOG.md` and `d
   lessons (one or two per topic), the unchecked-amounts note, the advice boundary in code, and the
   fixed answer for a learner's own debts. See `CHANGELOG.md`.
 - The original five-step plan is complete. Verified by hand in the browser against local Ollama.
-- No tags. Not deployed anywhere. `main` = `origin/main` at `c7d9545` before this session's commit.
+- No tags. Not deployed anywhere.
+- Not pushed: `origin/main` is still at `39e28e9` (2026-10-01). The three backlog commits and this
+  session's commits are local only. So `COMPANY_BACKLOG.md` is not on GitHub yet: read it against
+  the public repo rules in `AGENTS.md` before the first push.
 - 2026-12-13: session files moved to the work system. Rules: `AGENTS.md`. Lessons: `LESSONS.md`.
   Old files whole in `docs/history/`. Docs only, no code changed. This commit is not pushed yet.
 
