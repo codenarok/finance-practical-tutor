@@ -2,6 +2,16 @@
 
 Newest first. Each entry: intent, action, validation, context for the next session.
 
+## 2026-12-13 – Moved to the shared work system (docs only)
+
+**Intent.** Use the same session files as the owner's other repos, losing nothing.
+
+**Action.** `AGENTS.md` is now the one rules file (the old `system_prompt.md` rules, the run steps and the gotchas from the old state file). `CLAUDE.md` is new and points to it; `system_prompt.md` is a pointer. `LESSONS.md` is new, with ten lessons taken from this changelog. `NEXT_SESSION_PROMPT.md` was rewritten to the state now. The old `system_prompt.md` and `NEXT_SESSION_PROMPT.md` are kept whole in `docs/history/`. This changelog is under its size limit, so no entry moved.
+
+**Validation.** Each history copy compared equal to the old file; no changelog line missing; the size check passes. No code, test or config file changed, so the suite was not re-run.
+
+**Context for next session.** Start from `AGENTS.md`. The repo is public: the new files hold no names, emails or paths. (Claude Code, claude-fable-5-2)
+
 ## 2026-10-01 – Debt advice closed off, and plainer wording
 
 **Intent.** A review found the advice boundary held for investments but not for debt: "Which debt do I pay first, my car loan or my card?" was not treated as an advice request, and a reply of "You should pay off your credit card first." passed the check. Advising a particular person about their own debts is debt counselling, a regulated activity with no exemption for being free (Regulated Activities Order article 39E; FCA PERG 17).
